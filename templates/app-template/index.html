@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{APP_NAME}} — {{APP_TAGLINE}}</title>
+  <meta name="description" content="{{APP_DESCRIPTION}}" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <!-- 可选：如需为本应用定制强调色，取消下方注释
+  <style>
+    :root { --accent: #3d5a80; --accent-soft: #eaf0f7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --accent: #7da2ce; --accent-soft: #24303e; }
+    }
+  </style>
+  -->
+</head>
+<body>
+  <main class="container">
+    <nav class="top-nav">
+      <a href="../index.html">← 全部应用</a>
+      <span>·</span>
+      <a href="./support.html">技术支持</a>
+      <span>·</span>
+      <a href="./privacy.html">隐私政策</a>
+    </nav>
+
+    <header>
+      <span class="badge">{{PLATFORMS}}</span>
+      <h1>{{APP_NAME}}（{{APP_ENGLISH_NAME}}）</h1>
+      <p class="subtitle">{{APP_DESCRIPTION}}</p>
+    </header>
+
+    <section class="grid" aria-label="核心特性">
+      <div class="card">
+        <h2>特性一</h2>
+        <p>在这里简述应用的第一项核心能力。</p>
+      </div>
+      <div class="card">
+        <h2>特性二</h2>
+        <p>在这里简述应用的第二项核心能力。</p>
+      </div>
+      <div class="card">
+        <h2>特性三</h2>
+        <p>在这里简述应用的第三项核心能力。</p>
+      </div>
+    </section>
+
+    <section class="links" aria-label="官方页面">
+      <a class="link-card" href="./support.html">
+        <strong>技术支持与常见问题 →</strong>
+        <span>查看使用指南、购买与恢复说明及开发者联系方式。</span>
+      </a>
+      <a class="link-card" href="./privacy.html">
+        <strong>隐私政策 →</strong>
+        <span>了解我们如何保护您的个人数据与隐私安全。</span>
+      </a>
+    </section>
+
+    <footer>
+      <span>© 2026 {{APP_NAME}}（{{APP_ENGLISH_NAME}}）</span>
+      <span>
+        <a href="../index.html">全部应用</a> ·
+        <a href="./support.html">技术支持</a> ·
+        <a href="./privacy.html">隐私政策</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
